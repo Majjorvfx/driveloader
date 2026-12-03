@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/Majjorvfx/driveloader/releases/download/v1.0.0/DriveLoader-Setup-1.0.0.exe",
+  "sha256": "b554b43944ab35ce86fb2e2759c441704e1e23158f8f0dc0f27a997c1b4b0170",
+  "size": 68207490,
+  "notes": "Primeira vers\u00e3o oficial do DriveLoader\nPergunta onde salvar (com op\u00e7\u00e3o de sempre usar a mesma pasta)\nFechar no X baixando: continua em segundo plano ou pausa (pergunta, com op\u00e7\u00e3o de lembrar)\nConfigura\u00e7\u00f5es completas: downloads, uploads, comportamento, avisos e sobre\nAtalhos do Drive: abre, mede o tamanho e baixa pastas que te mandaram\nCancelar pergunta se \u00e9 s\u00f3 o selecionado ou todos; cancelados podem recome\u00e7ar\nAviso autom\u00e1tico de vers\u00e3o nova"
+}
